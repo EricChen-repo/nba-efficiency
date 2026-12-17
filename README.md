@@ -14,7 +14,7 @@ Do traditional positions (point guard, shooting guard, small forward, power forw
 - Each player's stats were averaged across seasons for the PCA and summary statistics.
 
 ### Tools
-- R (tidyverse, caret, ggplot2) for data cleaning, modeling and visualization - View [code](https://github.com/your-username/repo-name/blob/main/analysis.Rmd)
+- R (tidyverse, caret, ggplot2) for data cleaning, modeling and visualization - See Report
 - Principal component analysis (PCA), stepwise regression, 10-fold cross-validation, logistic regression and k-means clustering
 
 ### Key Findings
